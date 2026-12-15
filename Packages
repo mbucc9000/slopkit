@@ -379,6 +379,24 @@ MD5sum: f2a9799df72b7b1c5ae8c519d1bdb63f
 SHA1: d127c088eef98af312c3029f1469abbc9afa7824
 SHA256: 81a6c8a23723509833a6e4365a1b5862665a4a6656351c02ca060ad1c5a286ca
 
+Package: com.mbucc9000.messagemute
+Version: 1.1.0
+Architecture: iphoneos-arm
+Name: MessageMute
+Description: Swipe left in Messages to show Hide Alerts and Delete side by side on iOS 6.
+Author: mbucc9000
+Maintainer: mbucc9000
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 6.0), firmware (<< 7.0)
+Installed-Size: 76
+Icon: https://mbucc9000.github.io/slopkit/assets/icons/com.mbucc9000.messagemute.png
+Depiction: https://mbucc9000.github.io/slopkit/pkg/com.mbucc9000.messagemute/depiction.html?80d0b1a6f8
+Filename: debs/com.mbucc9000.messagemute_1.1.0_iphoneos-arm.deb
+Size: 12638
+MD5sum: 91778162f2d218c6cb35f9469710b20f
+SHA1: 5ee804cd272508ff578d4f942446212d80ee6d39
+SHA256: a35cda0eb9b2fa5e1ad9d1d4ce57b89c377dfb19f2936eba20305fa6b29d7880
+
 Package: com.mbucc9000.messagesearch
 Version: 1.0.0
 Architecture: iphoneos-arm
@@ -578,7 +596,7 @@ SHA1: fa2a38cea043acb3ead8f581f1ccc97bf212dae4
 SHA256: b7c29b23937057450210d2c02a7cd55f4ed1dfd840459ee1fb6db13c74c08399
 
 Package: com.mbucc9000.slopkit
-Version: 1.0.19
+Version: 1.0.20
 Architecture: iphoneos-arm
 Name: slopkit Settings
 Description: All your slopkit tweaks in one place in Settings. Every slopkit tweak shows up under one slopkit row, and tweaks with settings open their own pane from there.
@@ -586,14 +604,14 @@ Author: mbucc9000
 Maintainer: mbucc9000
 Section: Tweaks
 Depends: mobilesubstrate, preferenceloader
-Installed-Size: 1124
+Installed-Size: 1144
 Icon: https://mbucc9000.github.io/slopkit/assets/icons/com.mbucc9000.slopkit.png
-Depiction: https://mbucc9000.github.io/slopkit/pkg/com.mbucc9000.slopkit/depiction.html?c3d0d862f6
-Filename: debs/com.mbucc9000.slopkit_1.0.19_iphoneos-arm.deb
-Size: 705378
-MD5sum: 2285f7bfe38b669b4d1d7cbe14edc471
-SHA1: a2c8166ae49bdba661219cd39000c22b939d7ef1
-SHA256: 91bbe4a07e2de0d93d9f73fc81fa27d74bc8184207ab2034c65b56bff931ef58
+Depiction: https://mbucc9000.github.io/slopkit/pkg/com.mbucc9000.slopkit/depiction.html?f51f5d45b6
+Filename: debs/com.mbucc9000.slopkit_1.0.20_iphoneos-arm.deb
+Size: 720212
+MD5sum: ece1d6d259c0077541c9e8260aea48c9
+SHA1: 5791694a4012d81541ecf5cd4658ccfe5c955147
+SHA256: 83700727f770d11b2e84ad3ad0d6641bbf0c573480b6ba3b657aaaa474a512d5
 
 Package: com.mbucc9000.smsrelay
 Version: 1.0.3
