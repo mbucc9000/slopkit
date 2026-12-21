@@ -452,7 +452,7 @@ SHA1: de4b825bb711ab0a0b234490466f5a67e4b60285
 SHA256: a44f23217bef895a2a07567aee674e0c13df33d9cabc37757ff64d9f7905e99c
 
 Package: com.mbucc9000.mirrorfront
-Version: 1.1.0
+Version: 1.2.1
 Architecture: iphoneos-arm
 Name: MirrorFront
 Description: Saves front-camera photos and videos mirrored, exactly as the preview shows them. Works in Camera and in the lock screen camera.
@@ -460,14 +460,16 @@ Author: mbucc9000
 Maintainer: mbucc9000
 Section: Tweaks
 Depends: mobilesubstrate
+Conflicts: com.mbucc9000.mirrorroll
+Replaces: com.mbucc9000.mirrorroll
 Installed-Size: 60
 Icon: https://mbucc9000.github.io/slopkit/assets/icons/com.mbucc9000.mirrorfront.png
-Depiction: https://mbucc9000.github.io/slopkit/pkg/com.mbucc9000.mirrorfront/depiction.html?61ff565deb
-Filename: debs/com.mbucc9000.mirrorfront_1.1.0_iphoneos-arm.deb
-Size: 7770
-MD5sum: c494a0dd84fa891491f9aa66912095c5
-SHA1: 7ef4d8e7a526c7f08e6cdf7a5d911edf90e34f98
-SHA256: 5474409b147eb8aa126fe9d3e64ec1db51655da95c4f179e3810e8f7cd205ef8
+Depiction: https://mbucc9000.github.io/slopkit/pkg/com.mbucc9000.mirrorfront/depiction.html?875b1298a4
+Filename: debs/com.mbucc9000.mirrorfront_1.2.1_iphoneos-arm.deb
+Size: 12620
+MD5sum: f17121744505d1d4313c3da0b36bff58
+SHA1: 7b6a3ac9c19f54a5e1281581ffbc5ead2e6fec8c
+SHA256: 1ed5ba9057e5980ca9d364a23f86e6e9b17bac7f1ba8d50fe816c8b0f75f4582
 
 Package: com.mbucc9000.newmail
 Version: 1.0.0
