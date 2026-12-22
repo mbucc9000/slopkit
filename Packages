@@ -598,7 +598,7 @@ SHA1: fa2a38cea043acb3ead8f581f1ccc97bf212dae4
 SHA256: b7c29b23937057450210d2c02a7cd55f4ed1dfd840459ee1fb6db13c74c08399
 
 Package: com.mbucc9000.slopkit
-Version: 1.0.20
+Version: 1.0.21
 Architecture: iphoneos-arm
 Name: slopkit Settings
 Description: All your slopkit tweaks in one place in Settings. Every slopkit tweak shows up under one slopkit row, and tweaks with settings open their own pane from there.
@@ -606,14 +606,14 @@ Author: mbucc9000
 Maintainer: mbucc9000
 Section: Tweaks
 Depends: mobilesubstrate, preferenceloader
-Installed-Size: 1144
+Installed-Size: 1252
 Icon: https://mbucc9000.github.io/slopkit/assets/icons/com.mbucc9000.slopkit.png
-Depiction: https://mbucc9000.github.io/slopkit/pkg/com.mbucc9000.slopkit/depiction.html?f51f5d45b6
-Filename: debs/com.mbucc9000.slopkit_1.0.20_iphoneos-arm.deb
-Size: 720212
-MD5sum: ece1d6d259c0077541c9e8260aea48c9
-SHA1: 5791694a4012d81541ecf5cd4658ccfe5c955147
-SHA256: 83700727f770d11b2e84ad3ad0d6641bbf0c573480b6ba3b657aaaa474a512d5
+Depiction: https://mbucc9000.github.io/slopkit/pkg/com.mbucc9000.slopkit/depiction.html?44bbe57ac9
+Filename: debs/com.mbucc9000.slopkit_1.0.21_iphoneos-arm.deb
+Size: 739006
+MD5sum: 54ae4c6a727bd362fbd79a515bf96a0d
+SHA1: 36ad062008be84e91ffe6dd25e1fd65b3628dff6
+SHA256: f44c43a62b40a6893a653cd42738ee153d15552d407cf1660ba69aef8889b4e0
 
 Package: com.mbucc9000.smsrelay
 Version: 1.0.3
