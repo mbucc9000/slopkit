@@ -21,13 +21,13 @@
 <p class="gfoot">There are no settings to configure.</p>
 <h2>Compatibility</h2>
 <div class="group">
-<div class="cell value"><span class="label">iOS</span><span class="detail">6.1.3 (iPod touch 5)</span></div>
+<div class="cell value"><span class="label">iOS</span><span class="detail">5.0 – 10.3.4</span></div>
 <div class="cell value"><span class="label">Architecture</span><span class="detail">32-bit (armv7)</span></div>
 <div class="cell value"><span class="label">RAM</span><span class="detail">256 MB or more</span></div>
 </div>
 <h2>Package</h2>
 <div class="group">
-<div class="cell value"><span class="label">Version</span><span class="detail">1.0.1</span></div>
+<div class="cell value"><span class="label">Version</span><span class="detail">1.1.0</span></div>
 <div class="cell value"><span class="label">Updated</span><span class="detail">2026-12-21</span></div>
 <div class="cell value"><span class="label">Size</span><span class="detail">4 KB</span></div>
 <div class="cell value"><span class="label">Section</span><span class="detail">Tweaks</span></div>
@@ -35,14 +35,17 @@
 <p class="gfoot">com.mbucc9000.wificompat</p>
 <h2>What it does</h2>
 <div class="group">
-<div class="card"><ul><li>Most new routers (eero, Xfinity, Wi-Fi 6 mesh) run WPA2 and WPA3 together. iOS 6 shows those networks and takes the password, then never joins.</li><li>The cause is a bug in wifid: it picks WPA3, which it can&#x27;t do, and gives up before it talks to the router. WiFiCompat makes it pick WPA2, which these routers still accept.</li><li>Works on 5 GHz and 2.4 GHz, and on saved networks too. Networks set to WPA3 only still won&#x27;t work.</li><li>Only the iPod touch 5 on iOS 6.1.3 for now. On anything else it does nothing.</li></ul></div>
+<div class="card"><ul><li>Most new routers (eero, Xfinity, Wi-Fi 6 mesh) run WPA2 and WPA3 together. Older iOS shows those networks and takes the password, then never joins.</li><li>The cause is a bug in wifid, the same on iOS 5 through 10: it picks WPA3, which it can&#x27;t do, and gives up before it talks to the router. WiFiCompat makes it pick WPA2, which these routers still accept.</li><li>Works on 5 GHz and 2.4 GHz, and on saved networks too. Networks set to WPA3 only still won&#x27;t work.</li><li>For 32-bit devices on iOS 5 to 10: iPhone 3GS to 5c, iPod touch 3 to 5, iPad 1 to 4 and the first iPad mini. Tested on an iPod touch 5 with iOS 6.1.3. The other versions were checked against their wifid, not on a device.</li></ul></div>
 </div>
 <h2>Depends</h2>
 <div class="group">
 <div class="cell plain"><span class="label">Cydia Substrate (&gt;= 0.9.5000)</span></div>
-<div class="cell plain"><span class="label">iOS (&gt;= 6.0)</span></div>
+<div class="cell plain"><span class="label">iOS (&gt;= 5.0)</span></div>
 </div>
 <h2>Release notes</h2>
+<div class="group">
+<div class="card"><p class="ver">1.1.0 <span>— 2026-12-21</span></p><ul><li>Works on iOS 5 through 10 and every 32-bit device, not just the iPod touch 5.</li><li>No fixed code addresses any more, so it doesn&#x27;t depend on one wifid build.</li></ul></div>
+</div>
 <div class="group">
 <div class="card"><p class="ver">1.0.1 <span>— 2026-12-21</span></p><ul><li>First release.</li></ul></div>
 </div>
