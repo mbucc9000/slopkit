@@ -508,7 +508,7 @@ SHA1: 486a9cacfc1bbcd3c8881133901383442ca4f299
 SHA256: fbfc65f4e9476f042fc1ad8aedf60554b9fafd74459433a69bfe05f25e249de5
 
 Package: com.mbucc9000.photobeam
-Version: 1.0.0
+Version: 1.0.2
 Architecture: iphoneos-arm
 Name: PhotoBeam
 Description: Move photos and videos from this iPhone or iPod touch to your newer phone over Wi-Fi. Open PhotoBeam, type the address it shows into Safari on the same Wi-Fi, then tap Save Photos and they go straight into Photos. Afterwards you can delete them from this device (you confirm here). Photos can go the other way too.
@@ -516,14 +516,14 @@ Author: mbucc9000
 Maintainer: mbucc9000
 Section: Utilities
 Depends: firmware (>= 6.0)
-Installed-Size: 816
+Installed-Size: 820
 Icon: https://mbucc9000.github.io/slopkit/assets/icons/com.mbucc9000.photobeam.png
-Depiction: https://mbucc9000.github.io/slopkit/pkg/com.mbucc9000.photobeam/depiction.html?1f4f457928
-Filename: debs/com.mbucc9000.photobeam_1.0.0_iphoneos-arm.deb
-Size: 322752
-MD5sum: 10e2c01b389eaf12c9a545e2a3258027
-SHA1: 45ff03f5736715f6ce39185e8e8a17efa658589a
-SHA256: 94782863753629f6cc8d5f3e9dc9d8c87a75ddcc12d47ac3f890a472050f4a8e
+Depiction: https://mbucc9000.github.io/slopkit/pkg/com.mbucc9000.photobeam/depiction.html?399d267865
+Filename: debs/com.mbucc9000.photobeam_1.0.2_iphoneos-arm.deb
+Size: 325872
+MD5sum: 88e9224b4cb285963ec3f4ef47086598
+SHA1: 0f19b7be1d98f0b8b8dea358982f90b78d4ad1d7
+SHA256: a334494ddd229108509225b7a98d3d600a8f7c512bcc570fb1a928db98a7d946
 
 Package: com.mbucc9000.qrscanner
 Version: 1.0.0
